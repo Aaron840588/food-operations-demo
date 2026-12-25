@@ -1,0 +1,16 @@
+{
+  "name": "Food Manufacturing Operations Platform",
+  "short_name": "Food Operations",
+  "description": "A fictional workspace for production, inventory, and sales.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f5",
+  "theme_color": "#bc9037",
+  "icons": [
+    {
+      "src": "/grain.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
