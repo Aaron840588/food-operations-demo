@@ -96,4 +96,4 @@ The [quality workflow](https://github.com/Aaron840588/food-operations-demo/actio
 
 The demo and its tests use invented names, products, prices and records. Never add private payroll, client records or backups to the demo.
 
-This public repository is provided for portfolio review, not represented as an open-source licensed product. Existing copyright/license notices apply.
+The code is public for portfolio review only. It is not open source, and no license to copy, reuse or host it is granted.

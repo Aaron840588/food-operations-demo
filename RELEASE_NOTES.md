@@ -1,3 +1,12 @@
+# Tidier files — December 26, 2026
+
+- Icons left over from the project template are removed.
+- Older release notes no longer describe limits that have been resolved.
+- The README says plainly that no reuse license is granted.
+- No screen or calculation rule changes.
+
+---
+
 # Clearer guides and samples — December 25, 2026
 
 - Architecture, business rules and setup guides describe version 2.9.2.
@@ -54,14 +63,14 @@ Replace the public maintenance entry with a browser-only inventory, order and co
 
 Order fulfilment validates stock, prevents repeat deductions and retains order-time costs/prices. Reset restores original samples. A batch calculator shows illustrative margins independently of order prices. Responsive navigation, keyboard focus, status/error announcements, reduced motion and browser zoom are supported.
 
-The full backend remains unavailable and is not presented as restored. Existing security/privacy-history limitations still apply.
+The full backend was not part of this version. It returned on October 27.
 
 ---
 
 # Public release — October 22, 2026
 
-Publish an honest maintenance entry, generic backend errors, explicit CORS, security headers and synthetic timesheet examples. Update dependencies. Validation: 156 backend and 8 frontend tests plus lint, types, build and production dependency audits passed. Database recovery and real guest authorization remain required; historical commits may retain removed private files.
+Publish an honest maintenance entry, generic backend errors, explicit CORS, security headers and synthetic timesheet examples. Update dependencies. Validation: 156 backend and 8 frontend tests plus lint, types, build and production dependency audits passed.
 
 ## Deployment
 
-Publication uses the existing GitHub-to-Vercel integration after merging the reviewed changes into the default branch. Verify the deployment for the merge commit and the actual public URLs; a passing build alone does not prove external service health. Production verification results are recorded separately in the workspace release report.
+Publication uses the existing GitHub-to-Vercel integration after merging the reviewed changes into the default branch. Verify the deployment for the merge commit and the actual public URLs; a passing build alone does not prove external service health.
