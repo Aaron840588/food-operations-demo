@@ -3,6 +3,8 @@
 - Icons left over from the project template are removed.
 - Older release notes no longer describe limits that have been resolved.
 - The README says plainly that no reuse license is granted.
+- Proof pictures are read as JPEG, PNG or WebP only. Other formats are refused before they are decoded.
+- The quality check still fails on an open advisory, but now runs every test as well.
 - No screen or calculation rule changes.
 
 ---
