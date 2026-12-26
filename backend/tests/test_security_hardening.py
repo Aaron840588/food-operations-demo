@@ -237,6 +237,15 @@ class ProofImageTests(unittest.TestCase):
         with self.assertRaises(InvalidProofImage):
             normalize_proof_image(f"data:image/png;base64,{payload}", "image/png")
 
+    def test_other_picture_formats_are_never_decoded(self):
+        output = BytesIO()
+        Image.new("I", (1, 1)).save(output, format="TIFF")
+        payload = base64.b64encode(output.getvalue()).decode("ascii")
+        with patch("PIL.TiffImagePlugin.TiffImageFile.__init__") as decoder:
+            with self.assertRaises(InvalidProofImage):
+                normalize_proof_image(f"data:image/png;base64,{payload}", "image/png")
+        decoder.assert_not_called()
+
 
 class TimesheetSecurityIntegrationTests(unittest.TestCase):
     def setUp(self):

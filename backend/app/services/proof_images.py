@@ -35,14 +35,14 @@ def normalize_proof_image(data_url: str, declared_type: str) -> tuple[str, str]:
     try:
         with warnings.catch_warnings():
             warnings.simplefilter("error", Image.DecompressionBombWarning)
-            with Image.open(BytesIO(raw)) as image:
+            with Image.open(BytesIO(raw), formats=tuple(ALLOWED_FORMATS)) as image:
                 if image.width * image.height > MAX_IMAGE_PIXELS:
                     raise InvalidProofImage("Proof image dimensions are too large.")
                 detected_type = ALLOWED_FORMATS.get(image.format or "")
                 if detected_type != declared_type:
                     raise InvalidProofImage("Proof image content does not match its declared type.")
                 image.verify()
-            with Image.open(BytesIO(raw)) as image:
+            with Image.open(BytesIO(raw), formats=tuple(ALLOWED_FORMATS)) as image:
                 image = ImageOps.exif_transpose(image)
                 image.thumbnail((MAX_DIMENSION, MAX_DIMENSION), Image.Resampling.LANCZOS)
                 if image.mode != "RGB":
